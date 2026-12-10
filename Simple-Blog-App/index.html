@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Simple Blog</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Simple Blog</h1>
+
+        <div class="form-container">
+
+            <h2>Create New Post</h2>
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Enter post title">
+
+            <textarea
+                id="content"
+                placeholder="Write your post here...">
+            </textarea>
+
+            <button onclick="addPost()">
+                Add Post
+            </button>
+
+        </div>
+
+        <h2>Blog Posts</h2>
+
+        <div id="postList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
